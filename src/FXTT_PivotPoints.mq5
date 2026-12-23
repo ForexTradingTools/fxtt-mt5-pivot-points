@@ -1,14 +1,14 @@
 //+------------------------------------------------------------------+
 //| FXTT_PivotPoints.mq5                                             |
 //| Copyright 2026, Carlos Oliveira                                  |
-//| https://www.forextradingtools.eu                                 |
+//| https://www.mql5.com/en/users/cv4ever                           |
 //|                                                                  |
 //| Draws classic/Fibonacci/Camarilla/Woodie/DeMark pivot levels     |
 //| for Daily, Weekly (default) or Monthly periods.                  |
 //| All resistance and support groups can be hidden independently.   |
 //+------------------------------------------------------------------+
 #property copyright "Copyright 2026, Carlos Oliveira"
-#property link      "https://www.forextradingtools.eu/"
+#property link      "https://www.mql5.com/en/users/cv4ever"
 #property version   "1.0"
 #property description "Configurable Pivot Points — Classic, Fibonacci, Camarilla, Woodie, DeMark"
 #property indicator_chart_window
